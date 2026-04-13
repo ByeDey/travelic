@@ -1,0 +1,8 @@
+flask
+boto3
+ultralytics
+Pillow
+numpy
+torch
+torchvision
+scikit-learn

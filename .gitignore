@@ -1,0 +1,50 @@
+# 환경변수 파일 (절대 커밋하지 말 것)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# 가상환경
+venv/
+env/
+.venv/
+
+# YOLO 학습 결과 (용량이 크므로 제외)
+runs/
+
+# 모델 가중치 (용량이 크므로 Git LFS 또는 별도 공유)
+*.pt
+*.pth
+*.onnx
+
+# 특징 벡터 파일 (용량이 크므로 제외)
+*.npz
+
+# 로그 파일
+*.log
+app.log
+
+# IDE 설정
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS 파일
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 임시 파일
+tmp/
+temp/
+
+# 잘못 생성된 Jinja2 폴더
+templates/{{*
